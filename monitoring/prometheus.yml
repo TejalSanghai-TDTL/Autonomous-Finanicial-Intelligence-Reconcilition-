@@ -1,0 +1,17 @@
+global:
+  scrape_interval: 15s
+
+scrape_configs:
+  - job_name: 'django_backend'
+    metrics_path: '/metrics'
+    static_configs:
+      - targets: ['backend:8000']
+  
+  - job_name: 'fastapi_ai'
+    metrics_path: '/metrics'
+    static_configs:
+      - targets: ['ai_engine:8001']
+      
+  - job_name: 'prometheus'
+    static_configs:
+      - targets: ['localhost:9090']

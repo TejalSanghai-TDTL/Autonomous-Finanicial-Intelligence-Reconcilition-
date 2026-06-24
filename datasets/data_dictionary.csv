@@ -1,0 +1,74 @@
+file,column,sample_value,dtype
+loan_master.csv,loan_account_no,LN000000001,object
+loan_master.csv,customer_id,CUST0015796,object
+loan_master.csv,customer_name,Customer 1,object
+loan_master.csv,product,Housing,object
+loan_master.csv,branch_id,BR0083,object
+loan_master.csv,region,East,object
+loan_master.csv,state,Rajasthan,object
+loan_master.csv,sanction_amount,250000,int64
+loan_master.csv,emi_amount,42014,int64
+loan_master.csv,dpd_bucket,CURRENT,object
+loan_master.csv,collection_agent_id,AG02039,object
+loan_master.csv,risk_grade,B,object
+collections_120000.csv,collection_txn_id,COLL0000000001,object
+collections_120000.csv,loan_account_no,LN000009059,object
+collections_120000.csv,customer_id,CUST0022994,object
+collections_120000.csv,branch_id,BR0139,object
+collections_120000.csv,agent_id,AG01761,object
+collections_120000.csv,collection_date,2026-03-17,object
+collections_120000.csv,collection_mode,UPI,object
+collections_120000.csv,payment_reference_id,UPIXAJI0Y6DPBHS,object
+collections_120000.csv,collected_amount,12036.35,float64
+collections_120000.csv,source_system,LMS,object
+collections_120000.csv,receipt_status,RECEIVED,object
+collections_120000.csv,geo_lat,31.940841,float64
+collections_120000.csv,geo_long,72.841065,float64
+collections_120000.csv,created_at,2026-03-17 19:16:00,object
+bank_statement_entries.csv,bank_txn_id,BANK0000000001,object
+bank_statement_entries.csv,bank_name,ICICI,object
+bank_statement_entries.csv,account_no,AC4212136945,object
+bank_statement_entries.csv,statement_date,2026-03-19,object
+bank_statement_entries.csv,value_date,2026-03-19,object
+bank_statement_entries.csv,credit_amount,12036.35,float64
+bank_statement_entries.csv,debit_amount,0.0,float64
+bank_statement_entries.csv,narration,UPI CREDIT UPIXAJI0Y6DPBHS LOAN LN000009059 CUST CUST0022994,object
+bank_statement_entries.csv,utr_cheque_imps_ref,UPIXAJI0Y6DPBHS,object
+bank_statement_entries.csv,predicted_loan_account_no,LN000009059,object
+bank_statement_entries.csv,source_collection_txn_id,COLL0000000001,object
+bank_statement_entries.csv,expected_exception_type,MATCHED_CANDIDATE,object
+reconciliation_cases.csv,case_id,CASE000000001,object
+reconciliation_cases.csv,collection_txn_id,COLL0000071788,object
+reconciliation_cases.csv,loan_account_no,LN000003775,object
+reconciliation_cases.csv,bank_txn_id,BANK0000044593,object
+reconciliation_cases.csv,exception_type,DELAYED_POSTING,object
+reconciliation_cases.csv,matching_confidence,0.3541,float64
+reconciliation_cases.csv,severity,Low,object
+reconciliation_cases.csv,status,Auto Resolved,object
+reconciliation_cases.csv,assigned_to,OPS0317,object
+reconciliation_cases.csv,sla_hours,72,int64
+reconciliation_cases.csv,aging_hours,151,int64
+reconciliation_cases.csv,recommended_action,Hold until T+window,object
+reconciliation_cases.csv,created_at,2026-01-28 17:00:00,object
+audit_logs.csv,audit_id,AUD0000000001,object
+audit_logs.csv,entity_type,reconciliation_case,object
+audit_logs.csv,entity_id,CASE000005990,object
+audit_logs.csv,action,APPROVED,object
+audit_logs.csv,performed_by,ops_user,object
+audit_logs.csv,timestamp,2026-01-19 13:01:00,object
+audit_logs.csv,remarks,Manual review required,object
+audit_logs.csv,ip_address,10.26.83.189,object
+collection_agents.csv,agent_id,AG00001,object
+collection_agents.csv,agent_name,Agent 1,object
+collection_agents.csv,branch_id,BR0190,object
+collection_agents.csv,agency_name,FieldPro,object
+collection_agents.csv,cash_collected_month,4157187,int64
+collection_agents.csv,cash_deposit_delay_avg_hours,28.84,float64
+collection_agents.csv,fraud_risk_score,25.63,float64
+communication_notifications.csv,notification_id,NOTIF000000001,object
+communication_notifications.csv,case_id,CASE000038854,object
+communication_notifications.csv,channel,Email,object
+communication_notifications.csv,recipient_type,Operations,object
+communication_notifications.csv,template_code,SLA_BREACH,object
+communication_notifications.csv,delivery_status,Sent,object
+communication_notifications.csv,sent_at,2025-09-11 12:00:00,object

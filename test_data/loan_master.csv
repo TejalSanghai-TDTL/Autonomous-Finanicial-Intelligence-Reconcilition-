@@ -1,0 +1,5 @@
+loan_account_no,customer_name,customer_phone,emi_amount,due_date,branch
+LN001,Rahul Kumar,9876543210,15000.00,2026-05-15,New Delhi
+LN002,Priya Sharma,9123456780,25000.00,2026-05-15,Mumbai
+LN003,Amit Patel,9988776655,10000.00,2026-05-15,Gujarat
+LN004,Suresh Gupta,9871234567,5000.00,2026-05-15,Chennai

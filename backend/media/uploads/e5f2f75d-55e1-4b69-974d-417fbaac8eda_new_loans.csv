@@ -1,0 +1,4 @@
+loan_account_no,customer_name,customer_phone,emi_amount,due_date,branch
+LN007,Rajesh Sharma,9811122233,25000.00,2026-05-19,Delhi
+LN008,Sneha Reddy,9844455566,14200.00,2026-05-19,Hyderabad
+LN009,Amit Patel,9822233344,8500.00,2026-05-19,Ahmedabad

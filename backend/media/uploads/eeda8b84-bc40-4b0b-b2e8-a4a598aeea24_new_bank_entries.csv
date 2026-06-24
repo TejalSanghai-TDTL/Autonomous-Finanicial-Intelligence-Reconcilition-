@@ -1,0 +1,4 @@
+transaction_ref_no,transaction_date,amount,description,bank_name,transaction_mode
+UTR44556677,2026-05-19,25000.00,IMPS OUT Rajesh Sharma settlement EMI LN007,SBI,IMPS
+UTR22334455,2026-05-19,14000.00,Sneha Reddy LN008 EMI repayment partial,HDFC,UPI
+UTR99990000,2026-05-19,890000.00,UNAUTHORIZED WIRE TRANSFER - RISK ALIGN,ICICI,NEFT
