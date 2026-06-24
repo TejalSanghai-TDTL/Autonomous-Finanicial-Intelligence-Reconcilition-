@@ -1,10 +1,10 @@
-# 🧠 Autonomous Financial Intelligence Platform
+#  Autonomous Financial Intelligence Platform
 
 An enterprise-grade, AI-powered financial reconciliation, data processing, and fraud detection platform. This system automates the ingestion, parsing, normalization, and reconciliation of massive loan books and bank statement datasets using vectorized machine learning and natural language processing.
 
 ---
 
-## 🏗️ System Architecture
+##  System Architecture
 
 The platform is designed as a secure, distributed microservices architecture consisting of a React-based frontend dashboard, a Django REST API backend, and a FastAPI AI matching engine.
 
@@ -33,7 +33,7 @@ graph TD
 
 ---
 
-## 🌟 Key Features
+##  Key Features
 
 *   **Vectorized AI Reconciliation Engine**: Performs 1-to-1, 1-to-Many, and Many-to-1 exact and fuzzy transaction matching across millions of records.
 *   **NLP Narration Parsing**: Extracts entity tokens (UTR numbers, phone numbers, customer names, loan accounts) from raw bank narrations using custom SpaCy pipelines.
@@ -45,7 +45,7 @@ graph TD
 
 ---
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 | Component | Tech Stack / Libraries | Role / Function |
 | :--- | :--- | :--- |
@@ -57,7 +57,7 @@ graph TD
 
 ---
 
-## 🚀 How to Run the Platform
+##  How to Run the Platform
 
 You can run the entire platform either inside Docker containers using Docker Compose, or locally on your host machine.
 
@@ -124,7 +124,7 @@ npm run dev
 
 ---
 
-## 🔒 Security & Data Integrity
+##  Security & Data Integrity
 
 *   **Atomic Transactions**: Bulk transaction operations are wrapped in Django's `transaction.atomic()` database context to ensure failure-resilient inserts.
 *   **File Hashing Validation**: Compares SHA256 hashes of incoming sheets before queuing them, rejecting duplicate statements immediately.
